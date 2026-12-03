@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@next/third-parties": "^15.5.28",
+    "@vercel/functions": "^3.12.1",
     "next": "^15.5.20",
     "posthog-js": "^1.438.13",
     "react": "19.1.0",

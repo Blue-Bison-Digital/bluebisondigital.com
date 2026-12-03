@@ -30,7 +30,7 @@ const SECTIONS = [
   },
   {
     heading: "Tools we use",
-    body: "Google Analytics, for traffic and referral data. PostHog, for on-site behavior and the session recordings above. Kit, for the newsletter. Each one receives only the data described here, and all three set cookies in your browser to do it.",
+    body: "Google Analytics, for traffic and referral data. PostHog, for on-site behavior and the session recordings above. Kit, for the newsletter. Each one receives only the data described here, and all three set cookies in your browser to do it. The site also sets one small cookie of its own that records only whether you're visiting from the EU, EEA or UK, so it knows whether to ask for consent. It holds no identifier and expires when you close your browser.",
   },
   {
     heading: "What we never do",
@@ -38,7 +38,7 @@ const SECTIONS = [
   },
   {
     heading: "Your choices",
-    body: "Every email includes an unsubscribe link. Unsubscribing removes you immediately. You can also block analytics cookies in your browser settings, or use any standard tracking blocker, and the site will work exactly the same.",
+    body: "If you're visiting from the EU, EEA or UK, Google Analytics and PostHog don't load, and no session is recorded, until you accept in the cookie banner. Decline, or ignore the banner, and they never load. You can change your answer any time with the Cookie settings link at the bottom of every page. Everywhere else, you can block analytics cookies in your browser settings or with any standard tracking blocker, and the site will work exactly the same. Every email includes an unsubscribe link, and unsubscribing removes you immediately.",
   },
 ];
 

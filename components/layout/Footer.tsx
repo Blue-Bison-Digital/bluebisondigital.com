@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Logo } from "@/components/brand/Logo";
+import { ConsentSettingsLink } from "@/components/analytics/ConsentSettingsLink";
 import { siteConfig } from "@/site.config";
 import styles from "./Footer.module.css";
 
@@ -64,9 +65,12 @@ export function Footer() {
 
         <div className={styles.legal}>
           <p>&copy; 2026 Blue Bison Digital. All rights reserved.</p>
-          <Link className={styles.legalLink} href="/privacy">
-            Privacy
-          </Link>
+          <div className={styles.legalLinks}>
+            <Link className={styles.legalLink} href="/privacy">
+              Privacy
+            </Link>
+            <ConsentSettingsLink className={`${styles.legalLink} ${styles.legalButton}`} />
+          </div>
         </div>
       </div>
     </footer>

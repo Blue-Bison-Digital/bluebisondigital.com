@@ -85,3 +85,18 @@
     align-items: flex-start;
   }
 }
+
+.legalLinks {
+  display: flex;
+  gap: 24px;
+}
+
+/* "Cookie settings" is a button (it opens the banner, it doesn't navigate),
+   styled to match the Privacy link beside it. */
+.legalButton {
+  background: none;
+  border: 0;
+  padding: 0;
+  font-size: inherit;
+  cursor: pointer;
+}
