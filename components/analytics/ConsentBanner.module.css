@@ -1,0 +1,83 @@
+.banner {
+  position: fixed;
+  z-index: 150; /* above the header, below the skip link (200) */
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  max-width: 720px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px 24px;
+  background: var(--navy);
+  color: var(--on-navy);
+  border: 1px solid var(--navy-mid);
+  border-radius: var(--radius-card);
+  box-shadow: 0 12px 32px rgba(19, 29, 65, 0.28);
+}
+
+@media (min-width: 640px) {
+  .banner {
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
+  }
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--white);
+}
+.title:focus {
+  outline: none;
+}
+
+.body {
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.link {
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+/* Both choices share one style: equal weight is the point. */
+.button {
+  flex: 1;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  line-height: 1;
+  padding: 12px 20px;
+  border-radius: var(--radius-btn);
+  border: 1px solid var(--blue);
+  background: transparent;
+  color: var(--white);
+  cursor: pointer;
+  transition: background-color var(--dur-hover) var(--ease-out);
+}
+.button:hover {
+  background: var(--navy-mid);
+}
+.button:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
